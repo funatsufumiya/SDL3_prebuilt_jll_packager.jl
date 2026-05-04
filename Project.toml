@@ -1,0 +1,4 @@
+name = "SDL3_prebuilt_jll_packager"
+uuid = "1eafddc9-bca7-4c56-a2ee-e95f077a4df3"
+version = "0.1.0"
+authors = ["Fumiya Funatsu <funatsu.fumiya@gmail.com>"]
