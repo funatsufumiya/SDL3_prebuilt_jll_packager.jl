@@ -30,4 +30,4 @@ println("")
 println("$gist")
 
 rm("Artifacts.toml", force=true)
-add_artifact!("Artifacts.toml", "libui_ng_prebuilt_jll", gist)
+add_artifact!("Artifacts.toml", "SDL3_prebuilt_jll", gist)
